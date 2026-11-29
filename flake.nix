@@ -76,6 +76,8 @@
       inputs.nixpkgs.follows = "nixpkgs-stable";
     };
 
+    skincare-app.url = "github:Devops-Plaza-SL/skincare-app";
+
     stripe-router = {
       url = "github:Devops-Plaza-SL/stripe-webhook-router";
       inputs.nixpkgs.follows = "nixpkgs-stable";
@@ -220,6 +222,7 @@
     , nixpkgs-stable
     , home-manager-stable
     , screeny
+    , skincare-app
     , grpc-proxier
     , pdf-detective
     , claude-code-nix
@@ -306,6 +309,7 @@
             ijohanne-nur.nixosModules.pg-exporter
             ijohanne-nur.nixosModules.zot
             screeny.nixosModules.default
+            skincare-app.nixosModules.default
             grpc-proxier.nixosModules.default
             pdf-detective.nixosModules.default
             shouldidrinktoday.nixosModules.default

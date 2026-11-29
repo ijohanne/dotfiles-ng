@@ -24,6 +24,7 @@ in
     ./observability-auth.nix
     ./kubernetes.nix
     ./screeny.nix
+    ./skincare-app.nix
     ./grpc-proxier.nix
     ./pdf-detective.nix
     ./shouldidrinktoday.nix
