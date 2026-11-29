@@ -25,7 +25,7 @@ in
 
     mailgun = {
       domain = "m.opsplaza.com";
-      from = "Skin Scanner <scanner@m.opsplaza.com>";
+      from = "scanner@m.opsplaza.com";
       baseUrl = "https://api.eu.mailgun.net/v3";
       apiKeyFile = config.sops.secrets.mailgun_sending_key_opsplaza.path;
     };
