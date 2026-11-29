@@ -3235,11 +3235,11 @@
         "nixpkgs": "nixpkgs-skincare-app"
       },
       "locked": {
-        "lastModified": 1795966836,
-        "narHash": "sha256-SMLwiY7WkSCqiyoB9ZOUXanPxnK/pC6ZwuDruVUPOAQ=",
+        "lastModified": 1795973388,
+        "narHash": "sha256-OUbuuh+5cDi6f9GVq2l8WeSTJSav/6nA2g4EVN/H/50=",
         "owner": "Devops-Plaza-SL",
         "repo": "skincare-app",
-        "rev": "5f0f0e17a864679d504567433452f54813a273bd",
+        "rev": "47a2b530a07332396ee185d2ff152708676b7734",
         "type": "github"
       },
       "original": {
