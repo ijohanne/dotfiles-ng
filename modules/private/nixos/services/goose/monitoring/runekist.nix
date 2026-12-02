@@ -7,6 +7,7 @@ let
   '';
 in
 {
+  services.prometheus.ruleFiles = [ ./runekist-vault-coordinate.rules.yml ];
   services.prometheus.scrapeConfigs = [
     {
       job_name = "runekist";
