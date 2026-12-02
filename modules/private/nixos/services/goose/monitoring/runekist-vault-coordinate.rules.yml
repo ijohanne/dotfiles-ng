@@ -1,0 +1,11 @@
+# Source: Runekist prometheus/rules/runekist-alerts.yml
+groups:
+  - name: runekist.vaults
+    rules:
+      - alert: RunekistUnknownVaultCoordinate
+        expr: time() - runekist_total_battle_chat_unknown_vault_coordinate_timestamp_seconds < 3600
+        labels:
+          severity: ticket
+        annotations:
+          summary: Ancient Vaults received an unfamiliar coordinate format
+          description: Inspect the ancient_vault_coordinate_unrecognized event for the retained observation and message reference.
