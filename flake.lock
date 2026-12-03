@@ -2144,22 +2144,6 @@
         "type": "github"
       }
     },
-    "nixpkgs-skincare-app": {
-      "locked": {
-        "lastModified": 1792094642,
-        "narHash": "sha256-zp8ToDMnqZcu4o4IH9pdwXFXGp7yLm/M0dEnNWnyd7I=",
-        "owner": "NixOS",
-        "repo": "nixpkgs",
-        "rev": "fe13242281a67641c0102cdb1087f0ebe586c7df",
-        "type": "github"
-      },
-      "original": {
-        "owner": "NixOS",
-        "ref": "nixos-unstable",
-        "repo": "nixpkgs",
-        "type": "github"
-      }
-    },
     "nixpkgs-stable": {
       "locked": {
         "lastModified": 1795258312,
@@ -2306,6 +2290,22 @@
     },
     "nixpkgs_17": {
       "locked": {
+        "lastModified": 1792094642,
+        "narHash": "sha256-zp8ToDMnqZcu4o4IH9pdwXFXGp7yLm/M0dEnNWnyd7I=",
+        "owner": "NixOS",
+        "repo": "nixpkgs",
+        "rev": "fe13242281a67641c0102cdb1087f0ebe586c7df",
+        "type": "github"
+      },
+      "original": {
+        "owner": "NixOS",
+        "ref": "nixos-unstable",
+        "repo": "nixpkgs",
+        "type": "github"
+      }
+    },
+    "nixpkgs_18": {
+      "locked": {
         "lastModified": 1775710090,
         "narHash": "sha256-ar3rofg+awPB8QXDaFJhJ2jJhu+KqN/PRCXeyuXR76E=",
         "owner": "NixOS",
@@ -2320,7 +2320,7 @@
         "type": "github"
       }
     },
-    "nixpkgs_18": {
+    "nixpkgs_19": {
       "locked": {
         "lastModified": 1785828668,
         "narHash": "sha256-8fsyqeO+mJqvIzeO4xIpgJe/f7MTbbVTEC6RT6WSXNs=",
@@ -3136,11 +3136,11 @@
         "rust-overlay": "rust-overlay_9"
       },
       "locked": {
-        "lastModified": 1795443421,
-        "narHash": "sha256-A0gxxlPSxO8U3rd5uFD811v5AMqHjN7byh2KyF+GYLY=",
+        "lastModified": 1796325441,
+        "narHash": "sha256-x8d6JNY74v8PHPKS+JvYMM+drMX6TxebkQuw6gRzP3c=",
         "owner": "Devops-Plaza-SL",
         "repo": "screeny",
-        "rev": "7dabf4f31e42f1a43f2da34c89d2c4db1dfcbec0",
+        "rev": "40da56e3df281e362f655bf534f02f64df9484da",
         "type": "github"
       },
       "original": {
@@ -3232,7 +3232,7 @@
     },
     "skincare-app": {
       "inputs": {
-        "nixpkgs": "nixpkgs-skincare-app"
+        "nixpkgs": "nixpkgs_17"
       },
       "locked": {
         "lastModified": 1795973388,
@@ -3737,7 +3737,7 @@
     "t3code-nix": {
       "inputs": {
         "flake-utils": "flake-utils_19",
-        "nixpkgs": "nixpkgs_17"
+        "nixpkgs": "nixpkgs_18"
       },
       "locked": {
         "lastModified": 1780621187,
@@ -4035,7 +4035,7 @@
     "vardrun": {
       "inputs": {
         "flake-utils": "flake-utils_21",
-        "nixpkgs": "nixpkgs_18",
+        "nixpkgs": "nixpkgs_19",
         "nixpkgs-x86_64-darwin": "nixpkgs-x86_64-darwin"
       },
       "locked": {
