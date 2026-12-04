@@ -1,17 +1,16 @@
-{ pkgs, network, lib, config, modules, ... }:
+{ pkgs, network, lib, config, ... }:
 
 let
   hickory-dns = pkgs.rustPlatform.buildRustPackage rec {
     pname = "hickory-dns";
-    version = "0.26.1";
+    version = "0.26.4";
     src = pkgs.fetchFromGitHub {
       owner = "hickory-dns";
       repo = "hickory-dns";
       rev = "v${version}";
-      hash = "sha256-jRcq9b409O5bjta8hFLFBFC6ILf8QA2EZ8tQqk2m1Rk=";
+      hash = "sha256-h36lTanT8hBw3dDH5v5QvQrcreD9t/r6NxAxEvWlhFo=";
     };
-    cargoHash = "sha256-zszSkclNCLGVchWiNdtNLJeY2j5CmubjMjhwVwsvRP8=";
-    patches = [ modules.public.patches.hickoryDnsQminNxdomain ];
+    cargoHash = "sha256-dsU3wuONqGhMG4tyb3GRO5Kinu95OqiiRJjP+tYwRfg=";
     buildAndTestSubdir = "bin";
     buildFeatures = [ "sqlite" "resolver" "recursor" "prometheus-metrics" "dnssec-ring" ];
     nativeBuildInputs = [ pkgs.pkg-config ];
@@ -374,6 +373,7 @@ let
     [zones.stores]
     type = "recursor"
     roots = "${rootHints}"
+    qname_minimization = "Relaxed"
     ns_cache_size = 1024
     record_cache_size = 1048576
   '';
