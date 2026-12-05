@@ -159,7 +159,7 @@
     };
 
     vardrun-server = {
-      url = "github:uptimeplaza/vardrun/b57daaee88022240865a404be6d5d5b3ff344072";
+      url = "github:uptimeplaza/vardrun/4912fa01ee7b5d8e0141daa19d45bddb677a8385";
       inputs.nixpkgs.follows = "vardrun/nixpkgs";
       inputs.nixpkgs-x86_64-darwin.follows = "vardrun/nixpkgs-x86_64-darwin";
       inputs.flake-utils.follows = "vardrun/flake-utils";

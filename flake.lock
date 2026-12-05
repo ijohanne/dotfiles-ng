@@ -4069,17 +4069,17 @@
         ]
       },
       "locked": {
-        "lastModified": 1795344621,
-        "narHash": "sha256-Enjo51NFXJ1UwVu97PoF8uO+gi4gfdt2fRy1THmDSR0=",
+        "lastModified": 1796503197,
+        "narHash": "sha256-zbf/PRVty4IwV5Po6jbiCVn6/QyucWttZLaxf8h1Fr0=",
         "owner": "uptimeplaza",
         "repo": "vardrun",
-        "rev": "b57daaee88022240865a404be6d5d5b3ff344072",
+        "rev": "4912fa01ee7b5d8e0141daa19d45bddb677a8385",
         "type": "github"
       },
       "original": {
         "owner": "uptimeplaza",
         "repo": "vardrun",
-        "rev": "b57daaee88022240865a404be6d5d5b3ff344072",
+        "rev": "4912fa01ee7b5d8e0141daa19d45bddb677a8385",
         "type": "github"
       }
     },
