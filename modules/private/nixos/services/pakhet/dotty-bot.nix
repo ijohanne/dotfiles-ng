@@ -30,7 +30,7 @@ in
     enable = true;
     settings.database_backend = "postgres";
     settings.limits = {
-      timeout_seconds = 120;
+      timeout_seconds = 180;
       max_tool_calls = 12;
       max_tool_result_bytes = 131072;
     };
