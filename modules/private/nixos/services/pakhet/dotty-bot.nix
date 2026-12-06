@@ -33,6 +33,7 @@ in
       timeout_seconds = 180;
       max_tool_calls = 12;
       max_tool_result_bytes = 131072;
+      max_output_tokens = 32768;
     };
     credentialFiles = {
       DATABASE_URL = config.sops.templates.openai-discord-bot-database-url.path;
