@@ -29,6 +29,7 @@ in
   services.discord-ai-bot = {
     enable = true;
     settings.database_backend = "postgres";
+    settings.limits.max_tool_result_bytes = 98304;
     credentialFiles = {
       DATABASE_URL = config.sops.templates.openai-discord-bot-database-url.path;
       OAUTH_ENCRYPTION_KEY = config.sops.secrets.openai_discord_bot_secret_key.path;
