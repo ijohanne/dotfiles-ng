@@ -72,7 +72,7 @@
     };
 
     screeny-seshat = {
-      url = "github:Devops-Plaza-SL/screeny/73fe1d9f2f24203787c05f9bb5f681a5dad02eb9";
+      url = "github:Devops-Plaza-SL/screeny/acebd6e8ee11b1911eb7878c6371be3e14b5d39c";
       inputs.nixpkgs.follows = "nixpkgs-stable";
     };
 
