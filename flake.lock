@@ -244,6 +244,22 @@
         "type": "github"
       }
     },
+    "discord-ai-bot": {
+      "flake": false,
+      "locked": {
+        "lastModified": 1796562834,
+        "narHash": "sha256-zqjLNlyg09X29hLnbA+OUjsBWLZitQOR7kD+IteHyCQ=",
+        "owner": "ijohanne",
+        "repo": "discord_openai_bot",
+        "rev": "e06760bc8525c8091c538a11dafd2e2b9515173f",
+        "type": "github"
+      },
+      "original": {
+        "owner": "ijohanne",
+        "repo": "discord_openai_bot",
+        "type": "github"
+      }
+    },
     "disko": {
       "inputs": {
         "nixpkgs": [
@@ -1661,6 +1677,7 @@
     "ijohanne-nur": {
       "inputs": {
         "agent-skills-cli": "agent-skills-cli",
+        "discord-ai-bot": "discord-ai-bot",
         "hexokinase": "hexokinase",
         "hrafnsyn": "hrafnsyn",
         "hue_exporter": "hue_exporter",
@@ -1683,11 +1700,11 @@
         "zot": "zot"
       },
       "locked": {
-        "lastModified": 1795803712,
-        "narHash": "sha256-OpZkhaluZnGYaXZT21upzn1N/25kiZW1PW3oZvo3+aE=",
+        "lastModified": 1796563301,
+        "narHash": "sha256-4le9TAzc6erfdN1H2EuPEwlz0DPO14TQSGgX1DO1YAE=",
         "owner": "ijohanne",
         "repo": "nur-packages",
-        "rev": "61047e309ae22b03c6a6a12336181839612a1200",
+        "rev": "1c1e5154ca87e68a87a8067353d0fffd67fb6f8e",
         "type": "github"
       },
       "original": {

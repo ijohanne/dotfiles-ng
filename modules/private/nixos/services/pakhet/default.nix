@@ -34,6 +34,7 @@ in
     ./plausible.nix
     ./perlpimpnet.nix
     ./hrafnsyn.nix
+    ./dotty-bot.nix
     ./vardrun.nix
     ./node-exporter.nix
     ./pg-exporter.nix
