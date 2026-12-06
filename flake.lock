@@ -247,11 +247,11 @@
     "discord-ai-bot": {
       "flake": false,
       "locked": {
-        "lastModified": 1796565645,
-        "narHash": "sha256-wfUmNVfC4HuxldfnVOqO92sYVesHs6UmTw1SQWdRLds=",
+        "lastModified": 1796567634,
+        "narHash": "sha256-mJOV3hc9viMiLR14AcbFA6SXWaGet4xRZNH4pfD2Mf0=",
         "owner": "ijohanne",
         "repo": "discord_openai_bot",
-        "rev": "8abe17ccef89541492ee90e86ec02d196626ebe6",
+        "rev": "711d954e08d3508b5407a4890921c340eb15d311",
         "type": "github"
       },
       "original": {
@@ -1700,11 +1700,11 @@
         "zot": "zot"
       },
       "locked": {
-        "lastModified": 1796565755,
-        "narHash": "sha256-mcL0YD1SH1LhIwDLvaNl0aHNoBpDzE8+d2TnLrr8AgY=",
+        "lastModified": 1796567655,
+        "narHash": "sha256-yx8wOvbWrWE0RdMHWSAPIjZxJvbiTda0dxFhr9tmH4E=",
         "owner": "ijohanne",
         "repo": "nur-packages",
-        "rev": "12b7b0aec4ead28a90c90df67db986b599211e8d",
+        "rev": "0440889ed05adcc879ed67a043c2bab2e6b0ecd2",
         "type": "github"
       },
       "original": {
