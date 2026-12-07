@@ -29,6 +29,12 @@ in
   services.discord-ai-bot = {
     enable = true;
     settings.database_backend = "postgres";
+    settings.research_capture_channels = [
+      {
+        guild_id = "1309899633983492116";
+        channel_id = "1503526638393102458"; # member-list
+      }
+    ];
     settings.limits = {
       timeout_seconds = 180;
       max_tool_calls = 12;
