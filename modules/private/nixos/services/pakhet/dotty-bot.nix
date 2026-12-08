@@ -29,6 +29,10 @@ in
   services.discord-ai-bot = {
     enable = true;
     settings.database_backend = "postgres";
+    settings.dm_server_aliases = {
+      main = 1213159044894826496;
+      sk7 = 1309899633983492116;
+    };
     settings.research_capture_channels = [
       {
         guild_id = "1309899633983492116";
