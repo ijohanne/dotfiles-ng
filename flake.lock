@@ -3153,11 +3153,11 @@
         "rust-overlay": "rust-overlay_9"
       },
       "locked": {
-        "lastModified": 1796415363,
-        "narHash": "sha256-yp4R43TxdmOCa7P1jkiiWYWnQrVjA2Gh7/MaNrZz+4g=",
+        "lastModified": 1796717370,
+        "narHash": "sha256-py7kKrASwQSjSPqEitsSmrjSjm2sbvPEnF3E1aE3giU=",
         "owner": "Devops-Plaza-SL",
         "repo": "screeny",
-        "rev": "dc6e8c0e3d0ede58f218a346a8cb31458fe96e05",
+        "rev": "13dc9fb05207cc73bd1e58ebdc8ef7592c9be33f",
         "type": "github"
       },
       "original": {
