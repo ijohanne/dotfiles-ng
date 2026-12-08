@@ -1,0 +1,19 @@
+groups:
+  - name: runekist.capital
+    rules:
+      - alert: RunekistCapitalPublicationDelayed
+        expr: runekist_capital_import_oldest_unpublished_seconds{job="postgres",instance="app-srv-00.rbx.fr"} > 900
+        for: 2m
+        labels:
+          severity: warning
+        annotations:
+          summary: A clan has been waiting over 15 minutes for updated capital balances
+          description: Check blocked clans, waiting receipts, capital import jobs and the projection checkpoint using the Runekist monitoring runbook.
+      - alert: RunekistCapitalImportMonitoringMissing
+        expr: absent_over_time(runekist_capital_import_oldest_unpublished_seconds{job="postgres",instance="app-srv-00.rbx.fr"}[5m])
+        for: 1m
+        labels:
+          severity: warning
+        annotations:
+          summary: Runekist capital import monitoring has stopped reporting
+          description: Check the PostgreSQL exporter scrape and the runekist database query on the Roubaix application host.
