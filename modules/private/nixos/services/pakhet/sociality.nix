@@ -1,5 +1,8 @@
 { config, inputs, pkgs, ... }:
 
+let
+  host = "sociality.runekist.com";
+in
 {
   sops.secrets.socialitey_admin_password = { mode = "0400"; };
   sops.secrets.socialitey_secret_key_base = { mode = "0400"; };
@@ -15,13 +18,17 @@
   services.socialitey = {
     enable = true;
     package = inputs.sociality.packages.${pkgs.stdenv.hostPlatform.system}.default;
-    hostName = "sociality.runekist.com";
+    hostName = host;
     environmentFile = config.sops.templates."socialitey.env".path;
     nginx = {
       enable = true;
-      mode = "dns-01";
-      dnsProvider = "cloudflare";
-      dnsEnvironmentFile = config.sops.secrets.cloudflare_api_key.path;
+      mode = "http-01";
     };
+  };
+
+  services.nginx.virtualHosts.${host}.acmeRoot = "/var/lib/acme/acme-challenge";
+  security.acme.certs.${host} = {
+    inheritDefaults = false;
+    email = config.security.acme.defaults.email;
   };
 }
