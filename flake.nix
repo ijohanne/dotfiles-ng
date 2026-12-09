@@ -88,6 +88,8 @@
       inputs.nixpkgs.follows = "nixpkgs-stable";
     };
 
+    sociality.url = "github:Devops-Plaza-SL/sociality/master";
+
     grpc-proxier = {
       url = "github:ijohanne/grpc-proxier";
       inputs.nixpkgs.follows = "nixpkgs-stable";
@@ -313,6 +315,7 @@
             skincare-app.nixosModules.default
             grpc-proxier.nixosModules.default
             pdf-detective.nixosModules.default
+            inputs.sociality.nixosModules.default
             shouldidrinktoday.nixosModules.default
             unixpimpsnet.nixosModules.default
             themailer-wrapper.nixosModules.default

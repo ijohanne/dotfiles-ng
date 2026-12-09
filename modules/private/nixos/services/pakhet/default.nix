@@ -27,6 +27,7 @@ in
     ./skincare-app.nix
     ./grpc-proxier.nix
     ./pdf-detective.nix
+    ./sociality.nix
     ./shouldidrinktoday.nix
     ./unixpimpsnet.nix
     ./mailserver.nix
