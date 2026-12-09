@@ -1,0 +1,15 @@
+# Source: Runekist prometheus/rules/runekist-alerts.yml
+groups:
+  - name: runekist.chest-import
+    rules:
+      - alert: RunekistChestImportIncomplete
+        expr: |
+          ((runekist_collector_imports_exhausted > 0) or (runekist_collector_imports_oldest_age_seconds >= 1800))
+          and on (instance) (runekist_health_fleet_poll_valid == 1)
+          and on (instance) (time() - runekist_health_fleet_poll_timestamp_seconds < 180)
+        for: 2m
+        labels:
+          severity: warning
+        annotations:
+          summary: A chest import still needs attention
+          description: Check outstanding imports, original collector bindings and terminal accounting. Follow the single-sync recovery runbook before retrying.

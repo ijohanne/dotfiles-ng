@@ -10,6 +10,7 @@ in
   services.prometheus.ruleFiles = [
     ./runekist-vault-coordinate.rules.yml
     ./runekist-capital-import.rules.yml
+    ./runekist-chest-import.rules.yml
   ];
   services.prometheus.scrapeConfigs = [
     {
