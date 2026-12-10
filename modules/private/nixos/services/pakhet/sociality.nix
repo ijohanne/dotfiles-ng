@@ -5,13 +5,16 @@ let
   # The owner can provision the Google client after registering the deployed callback.
   encryptedKeys = "\n" + builtins.readFile ../../../../../secrets/pakhet.yaml;
   youtubeKeys = [ "socialitey_youtube_client_id" "socialitey_youtube_client_secret" ];
-  youtubeReady = builtins.all (key: lib.hasInfix "\n${key}:" encryptedKeys) youtubeKeys;
+  hasSecret = key: lib.hasInfix "\n${key}:" encryptedKeys;
+  youtubeReady = builtins.all hasSecret youtubeKeys;
+  youtubeComments = hasSecret "socialitey_youtube_public_api_key";
 in
 {
   sops.secrets.socialitey_admin_password = { mode = "0400"; };
   sops.secrets.socialitey_secret_key_base = { mode = "0400"; };
   sops.secrets.socialitey_youtube_client_id = lib.mkIf youtubeReady { mode = "0400"; };
   sops.secrets.socialitey_youtube_client_secret = lib.mkIf youtubeReady { mode = "0400"; };
+  sops.secrets.socialitey_youtube_public_api_key = lib.mkIf youtubeComments { mode = "0400"; };
   sops.templates."socialitey.env" = {
     mode = "0400";
     restartUnits = [ "socialitey.service" ];
@@ -21,6 +24,8 @@ in
     '' + lib.optionalString youtubeReady ''
       YOUTUBE_CLIENT_ID=${config.sops.placeholder.socialitey_youtube_client_id}
       YOUTUBE_CLIENT_SECRET=${config.sops.placeholder.socialitey_youtube_client_secret}
+    '' + lib.optionalString youtubeComments ''
+      YOUTUBE_PUBLIC_API_KEY=${config.sops.placeholder.socialitey_youtube_public_api_key}
     '';
   };
 
