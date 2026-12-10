@@ -3196,17 +3196,17 @@
         "rust-overlay": "rust-overlay_10"
       },
       "locked": {
-        "lastModified": 1796901447,
-        "narHash": "sha256-5u6qyuCN26cO82rmSKKeLdsysnTHOIICjPHWiMdDpyA=",
+        "lastModified": 1796923445,
+        "narHash": "sha256-SqSHN2mojNziEvC6awguZPATd7deYfGgPrp2gJ1SiEw=",
         "owner": "Devops-Plaza-SL",
         "repo": "screeny",
-        "rev": "fa9294ccbcd9566063d8ffd89502e46b5614d684",
+        "rev": "432f47b11df507d8d3a261ddf4b1e6444ad0c622",
         "type": "github"
       },
       "original": {
         "owner": "Devops-Plaza-SL",
         "repo": "screeny",
-        "rev": "fa9294ccbcd9566063d8ffd89502e46b5614d684",
+        "rev": "432f47b11df507d8d3a261ddf4b1e6444ad0c622",
         "type": "github"
       }
     },
