@@ -2161,7 +2161,7 @@
         "type": "github"
       }
     },
-    "nixpkgs-pakhet-nginx": {
+    "nixpkgs-nginx": {
       "locked": {
         "lastModified": 1796961681,
         "narHash": "sha256-qKfKNbrQdLlr6oLhAnLBy0DauTxLahtUDAolnDLX+2s=",
@@ -2889,7 +2889,7 @@
         "nixpkgs-agent-browser": "nixpkgs-agent-browser",
         "nixpkgs-kernel": "nixpkgs-kernel",
         "nixpkgs-pakhet-clamav": "nixpkgs-pakhet-clamav",
-        "nixpkgs-pakhet-nginx": "nixpkgs-pakhet-nginx",
+        "nixpkgs-nginx": "nixpkgs-nginx",
         "nixpkgs-stable": "nixpkgs-stable",
         "nixvim": "nixvim",
         "open-design": "open-design",

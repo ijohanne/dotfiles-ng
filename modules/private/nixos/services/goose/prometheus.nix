@@ -1,4 +1,4 @@
-{ network, config, pkgs, ... }:
+{ network, config, inputs, pkgs, ... }:
 
 {
   services.prometheus = {
@@ -73,6 +73,7 @@
 
   services.nginx = {
     enable = true;
+    package = inputs.nixpkgs-nginx.legacyPackages.${pkgs.stdenv.hostPlatform.system}.nginxStable;
     virtualHosts = {
       "grafana.${network.domain}" = {
         locations."/" = {

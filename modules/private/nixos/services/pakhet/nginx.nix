@@ -1,7 +1,7 @@
 { config, inputs, pkgs, ... }:
 
 let
-  nginxPkgs = inputs.nixpkgs-pakhet-nginx.legacyPackages.${pkgs.stdenv.hostPlatform.system};
+  nginxPkgs = inputs.nixpkgs-nginx.legacyPackages.${pkgs.stdenv.hostPlatform.system};
 in
 {
   security.acme = {
