@@ -12,6 +12,7 @@
 
     nixpkgs-kernel.url = "github:NixOS/nixpkgs/nixos-26.05";
     nixpkgs-pakhet-clamav.url = "github:NixOS/nixpkgs/2786a2a72088ecf32aea5b3ec52099e6a7cff78f";
+    nixpkgs-pakhet-nginx.url = "github:NixOS/nixpkgs/d80303f81960ce9fb2a936d5346dc2d84b847b6f";
 
     nixpkgs-agent-browser = {
       url = "github:NixOS/nixpkgs/nixos-unstable";

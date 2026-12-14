@@ -22,7 +22,11 @@ in
     '';
   };
 
-  services.dovecot2.settings.default_vsz_limit = "2G";
+  services.dovecot2.settings = {
+    default_vsz_limit = "2G";
+    # Override the mailserver module's legacy format to enable the CVE-2026-40017 fix.
+    dovecot_storage_version = lib.mkForce "2.4.5";
+  };
 
   services.postfix.settings.main = {
     relayhost = [ "[10.100.0.8]:2525" ];

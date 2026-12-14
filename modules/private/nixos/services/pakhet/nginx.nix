@@ -1,5 +1,8 @@
-{ config, pkgs, ... }:
+{ config, inputs, pkgs, ... }:
 
+let
+  nginxPkgs = inputs.nixpkgs-pakhet-nginx.legacyPackages.${pkgs.stdenv.hostPlatform.system};
+in
 {
   security.acme = {
     acceptTerms = true;
@@ -14,12 +17,13 @@
 
   services.nginx = {
     enable = true;
+    package = nginxPkgs.nginxStable;
     recommendedTlsSettings = true;
     recommendedOptimisation = true;
     recommendedProxySettings = true;
     statusPage = true;
     additionalModules = [
-      pkgs.nginxModules.geoip2
+      nginxPkgs.nginxModules.geoip2
     ];
     appendHttpConfig = ''
       proxy_headers_hash_max_size 1024;
