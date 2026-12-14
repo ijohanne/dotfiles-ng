@@ -2387,27 +2387,11 @@
     },
     "nixpkgs_20": {
       "locked": {
-        "lastModified": 1785828668,
-        "narHash": "sha256-8fsyqeO+mJqvIzeO4xIpgJe/f7MTbbVTEC6RT6WSXNs=",
+        "lastModified": 1797024251,
+        "narHash": "sha256-9VCZAHS3oQT7vzDKhjNkBHUmtvBx/83xRaDsR0+qYyc=",
         "owner": "NixOS",
         "repo": "nixpkgs",
-        "rev": "e72e4f299401a3689d4b3d5fc6496b11db7064eb",
-        "type": "github"
-      },
-      "original": {
-        "owner": "NixOS",
-        "ref": "nixos-unstable",
-        "repo": "nixpkgs",
-        "type": "github"
-      }
-    },
-    "nixpkgs_21": {
-      "locked": {
-        "lastModified": 1796541329,
-        "narHash": "sha256-MUOpxIfAgUwK21CCfOOVW5fUuVQZp0NF0aIqd5iCPYA=",
-        "owner": "NixOS",
-        "repo": "nixpkgs",
-        "rev": "f13cc2263db2091fb4650f8029eb334455cbde33",
+        "rev": "5845f98838c97f955775009bea141c8e442b692c",
         "type": "github"
       },
       "original": {
@@ -2930,8 +2914,7 @@
         "uptimeplaza-checker-ping": "uptimeplaza-checker-ping",
         "uptimeplaza-checker-ssl": "uptimeplaza-checker-ssl",
         "uptimeplaza-checker-website-screenshot": "uptimeplaza-checker-website-screenshot",
-        "vardrun": "vardrun",
-        "vardrun-server": "vardrun-server"
+        "vardrun": "vardrun"
       }
     },
     "runekist": {
@@ -4122,47 +4105,20 @@
       "inputs": {
         "flake-utils": "flake-utils_21",
         "nixpkgs": "nixpkgs_20",
+        "nixpkgs-osv": "nixpkgs-osv",
         "nixpkgs-x86_64-darwin": "nixpkgs-x86_64-darwin"
       },
       "locked": {
-        "lastModified": 1793254904,
-        "narHash": "sha256-SCst4uu+nk+L49wrRVpy9f/1XCDRZldeZHb0MzCICy4=",
+        "lastModified": 1797248106,
+        "narHash": "sha256-aj4ZXYjSuAMNFvErKhOl7Y37bu27g+9z9FHEg6iq6vU=",
         "owner": "uptimeplaza",
         "repo": "vardrun",
-        "rev": "b70eccaf76eadfcc1ed20fc69aa80fb2ae5dab85",
+        "rev": "b2670491459f63617efb5f95f3a5826273d82196",
         "type": "github"
       },
       "original": {
         "owner": "uptimeplaza",
         "repo": "vardrun",
-        "type": "github"
-      }
-    },
-    "vardrun-server": {
-      "inputs": {
-        "flake-utils": [
-          "vardrun",
-          "flake-utils"
-        ],
-        "nixpkgs": "nixpkgs_21",
-        "nixpkgs-osv": "nixpkgs-osv",
-        "nixpkgs-x86_64-darwin": [
-          "vardrun",
-          "nixpkgs-x86_64-darwin"
-        ]
-      },
-      "locked": {
-        "lastModified": 1796987313,
-        "narHash": "sha256-GTMHlvecuuunsmxJVCNX29EPZxB9Sg7N2+jeV/Vu11A=",
-        "owner": "uptimeplaza",
-        "repo": "vardrun",
-        "rev": "b2a092b7847bf2cf4c5fd63804cbc792f48405f4",
-        "type": "github"
-      },
-      "original": {
-        "owner": "uptimeplaza",
-        "repo": "vardrun",
-        "rev": "b2a092b7847bf2cf4c5fd63804cbc792f48405f4",
         "type": "github"
       }
     },
