@@ -4109,11 +4109,11 @@
         "nixpkgs-x86_64-darwin": "nixpkgs-x86_64-darwin"
       },
       "locked": {
-        "lastModified": 1797248106,
-        "narHash": "sha256-aj4ZXYjSuAMNFvErKhOl7Y37bu27g+9z9FHEg6iq6vU=",
+        "lastModified": 1797455261,
+        "narHash": "sha256-5RbX66I6g52IDL/kEofiImUTL0nOXVxqIV3SU5wjCSY=",
         "owner": "uptimeplaza",
         "repo": "vardrun",
-        "rev": "b2670491459f63617efb5f95f3a5826273d82196",
+        "rev": "1b1930dfd17557c8f4de9bec892a62054aa85a11",
         "type": "github"
       },
       "original": {
