@@ -1645,11 +1645,11 @@
         "nixpkgs": "nixpkgs_3"
       },
       "locked": {
-        "lastModified": 1797248735,
-        "narHash": "sha256-xFMUcFWw6/xXDm/dyQC8O4rmwR3Tddk/3I8jWvPQAMM=",
+        "lastModified": 1797454462,
+        "narHash": "sha256-C91ImTT/aX/WJ9G6PB16bVj7hlWJ9MQcukZtarKw3yY=",
         "owner": "ijohanne",
         "repo": "hrafnsyn",
-        "rev": "db64f3c6e547504f1c0037b87c18e7502129c40e",
+        "rev": "1cf17ef23c8d783665691793c9b354397ac8885b",
         "type": "github"
       },
       "original": {
@@ -1700,11 +1700,11 @@
         "zot": "zot"
       },
       "locked": {
-        "lastModified": 1797248797,
-        "narHash": "sha256-QQEN0W9ZOF5iGTbj4BApw9TC6leJI+kDFCxFlGa4uW4=",
+        "lastModified": 1797454518,
+        "narHash": "sha256-i68pRqH+C5vqZxRgxBQXmItQbgsGWKCivU/dU0BIE9U=",
         "owner": "ijohanne",
         "repo": "nur-packages",
-        "rev": "9359ad31f1595595a2d41b09bd2f53b37970fc19",
+        "rev": "c23a1d8ce2afd7395ff7dd44a4fa03a0f3d06c5b",
         "type": "github"
       },
       "original": {
