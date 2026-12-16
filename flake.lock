@@ -3186,11 +3186,11 @@
         "rust-overlay": "rust-overlay_9"
       },
       "locked": {
-        "lastModified": 1796717370,
-        "narHash": "sha256-py7kKrASwQSjSPqEitsSmrjSjm2sbvPEnF3E1aE3giU=",
+        "lastModified": 1797453448,
+        "narHash": "sha256-Cy7jTNFN7z89pFQktoZBC+QXl8g25+jigHfK+ZfJhpQ=",
         "owner": "Devops-Plaza-SL",
         "repo": "screeny",
-        "rev": "13dc9fb05207cc73bd1e58ebdc8ef7592c9be33f",
+        "rev": "efae5c1aa0be21ebe9942d970f39b9f728f3a7a8",
         "type": "github"
       },
       "original": {
