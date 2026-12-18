@@ -3326,11 +3326,11 @@
         "nixpkgs": "nixpkgs_18"
       },
       "locked": {
-        "lastModified": 1797606126,
-        "narHash": "sha256-Gf53ZqcILV2f92geQGl7CkS71Hl5/n+PttNLjryBxjk=",
+        "lastModified": 1797610581,
+        "narHash": "sha256-1ZJsKNzT8aoVQPoaZ+DmfZCTLMnWsMJ5nt089UYrwCw=",
         "owner": "Devops-Plaza-SL",
         "repo": "sociality",
-        "rev": "7f27623a839b9152aceb90f7721df4cc5155f1f3",
+        "rev": "9477edd5327d35342d0bbd6969a0288de1b6a0cd",
         "type": "github"
       },
       "original": {
