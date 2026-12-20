@@ -50,6 +50,7 @@
     };
 
     browser.clientMode = "both";
+    browser.sessionReuse.enable = false;
     giftCollection.directOpen = {
       enable = true;
       firstOpen = true;
