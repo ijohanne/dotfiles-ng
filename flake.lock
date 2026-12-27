@@ -2097,6 +2097,22 @@
         "type": "github"
       }
     },
+    "nixpkgs-nginx": {
+      "locked": {
+        "lastModified": 1796961681,
+        "narHash": "sha256-qKfKNbrQdLlr6oLhAnLBy0DauTxLahtUDAolnDLX+2s=",
+        "owner": "NixOS",
+        "repo": "nixpkgs",
+        "rev": "d80303f81960ce9fb2a936d5346dc2d84b847b6f",
+        "type": "github"
+      },
+      "original": {
+        "owner": "NixOS",
+        "repo": "nixpkgs",
+        "rev": "d80303f81960ce9fb2a936d5346dc2d84b847b6f",
+        "type": "github"
+      }
+    },
     "nixpkgs-ocr": {
       "locked": {
         "lastModified": 1767313136,
@@ -2158,22 +2174,6 @@
         "owner": "NixOS",
         "repo": "nixpkgs",
         "rev": "2786a2a72088ecf32aea5b3ec52099e6a7cff78f",
-        "type": "github"
-      }
-    },
-    "nixpkgs-nginx": {
-      "locked": {
-        "lastModified": 1796961681,
-        "narHash": "sha256-qKfKNbrQdLlr6oLhAnLBy0DauTxLahtUDAolnDLX+2s=",
-        "owner": "NixOS",
-        "repo": "nixpkgs",
-        "rev": "d80303f81960ce9fb2a936d5346dc2d84b847b6f",
-        "type": "github"
-      },
-      "original": {
-        "owner": "NixOS",
-        "repo": "nixpkgs",
-        "rev": "d80303f81960ce9fb2a936d5346dc2d84b847b6f",
         "type": "github"
       }
     },
@@ -2888,8 +2888,8 @@
         "nixpkgs": "nixpkgs_14",
         "nixpkgs-agent-browser": "nixpkgs-agent-browser",
         "nixpkgs-kernel": "nixpkgs-kernel",
-        "nixpkgs-pakhet-clamav": "nixpkgs-pakhet-clamav",
         "nixpkgs-nginx": "nixpkgs-nginx",
+        "nixpkgs-pakhet-clamav": "nixpkgs-pakhet-clamav",
         "nixpkgs-stable": "nixpkgs-stable",
         "nixvim": "nixvim",
         "open-design": "open-design",
@@ -3212,17 +3212,17 @@
         "rust-overlay": "rust-overlay_10"
       },
       "locked": {
-        "lastModified": 1797767193,
-        "narHash": "sha256-MZYH+CrT+TaehT+4973qnTaWOmPwWFScQSfErbOKLCY=",
+        "lastModified": 1798397274,
+        "narHash": "sha256-oFUV3jb0iRzd4cE4JY37cSYovPLNZd58/6Hkf75jRZ8=",
         "owner": "Devops-Plaza-SL",
         "repo": "screeny",
-        "rev": "55cc797191b762bff0821c57bc104d3962e979ac",
+        "rev": "1e07d267d733e77170179c7c454545b0d10ef7e2",
         "type": "github"
       },
       "original": {
         "owner": "Devops-Plaza-SL",
         "repo": "screeny",
-        "rev": "55cc797191b762bff0821c57bc104d3962e979ac",
+        "rev": "1e07d267d733e77170179c7c454545b0d10ef7e2",
         "type": "github"
       }
     },
