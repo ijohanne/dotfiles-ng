@@ -3212,17 +3212,17 @@
         "rust-overlay": "rust-overlay_10"
       },
       "locked": {
-        "lastModified": 1798397274,
-        "narHash": "sha256-oFUV3jb0iRzd4cE4JY37cSYovPLNZd58/6Hkf75jRZ8=",
+        "lastModified": 1798540769,
+        "narHash": "sha256-InzLuwK9x6/LvhWaiBXvbSYsS9wQH+yvQq9jXu4HpR0=",
         "owner": "Devops-Plaza-SL",
         "repo": "screeny",
-        "rev": "1e07d267d733e77170179c7c454545b0d10ef7e2",
+        "rev": "3833f9856d993e69bfadfa95f8788fb51949610d",
         "type": "github"
       },
       "original": {
         "owner": "Devops-Plaza-SL",
         "repo": "screeny",
-        "rev": "1e07d267d733e77170179c7c454545b0d10ef7e2",
+        "rev": "3833f9856d993e69bfadfa95f8788fb51949610d",
         "type": "github"
       }
     },
